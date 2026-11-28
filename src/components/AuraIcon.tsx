@@ -12,8 +12,8 @@ export default function AuraIcon({
   strokeWidth = 6,
   cornerLength = 26,
   dotRadius = 17,
-  cornerColor = "#080B0D",
-  dotColor = "#006064",
+  cornerColor = "var(--aura-text)",
+  dotColor = "var(--aura-primary)",
 }: AuraIconProps) {
   const margin = 8;
   const end = 100 - margin;

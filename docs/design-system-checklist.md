@@ -1,6 +1,7 @@
 myAura — Checklist maestro del Design System
 Versión: 0.0.2 · Estado: inventario inicial · Alcance: Landing, USER, ADMIN y CORPORATE.
 Convenciones
+
 - [ ] Pendiente.
 - [ ] ... — EN DESARROLLO Componente implementado parcialmente o pendiente de revisión.
 - [x] Aprobado tras validar diseño, accesibilidad, responsive y comportamiento.
@@ -8,41 +9,47 @@ Convenciones
 - No todos los ítems necesitan un archivo .tsx: algunos son patrones, variantes o reglas.
 - Para cada componente aprobado, registrar ruta de implementación y fecha en la sección Registro de aprobaciones.
 - Nuevos componentes se incorporarán cuando aparezcan durante el desarrollo de pantallas.
+
 01. Identidad y fundamentos
-- [ ] DS-001 Logo horizontal, vertical e isotipo — EN DESARROLLO
-- [ ] DS-002 Splash y animación de marca — EN DESARROLLO
-- [ ] DS-003 Paleta semántica de colores — EN DESARROLLO
-- [ ] DS-004 Tipografías y jerarquías — EN DESARROLLO
-- [ ] DS-005 Escala de espaciados — EN DESARROLLO
-- [ ] DS-006 Radios, bordes y sombras — EN DESARROLLO
-- [ ] DS-007 Iconografía Lucide — EN DESARROLLO
-- [ ] DS-008 Modo claro y oscuro
-- [ ] DS-009 Tokens de tamaños y anchos máximos — EN DESARROLLO
-- [ ] DS-010 Estados hover, focus, active y disabled
-- [ ] DS-011 Animaciones y transiciones
-- [ ] DS-012 Reglas de accesibilidad y contraste
+
+- [D] DS-001 Logo horizontal, vertical e isotipo
+- [D] DS-002 Splash y animación de marca
+- [D] DS-003 Paleta semántica de colores
+- [D] DS-004 Tipografías y jerarquías
+- [D] DS-005 Escala de espaciados
+- [D] DS-006 Radios, bordes y sombras
+- [D] DS-007 Iconografía Lucide
+- [P] DS-008 Modo claro y oscuro
+- [D] DS-009 Tokens de tamaños y anchos máximos
+- [P] DS-010 Estados hover, focus, active y disabled
+- [P] DS-011 Animaciones y transiciones
+- [P] DS-012 Reglas de accesibilidad y contraste
+
+
 02. Botones y acciones
-- [ ] DS-013 Botón principal — EN DESARROLLO
-- [ ] DS-014 Botón secundario — EN DESARROLLO
-- [ ] DS-015 Botón de contorno — EN DESARROLLO
-- [ ] DS-016 Botón discreto (ghost) — EN DESARROLLO
-- [ ] DS-017 Botón destructivo — EN DESARROLLO
-- [ ] DS-018 Botón deshabilitado — EN DESARROLLO
-- [ ] DS-019 Botón pequeño, mediano y grande
-- [ ] DS-020 Botón con icono
-- [ ] DS-021 Botón solo icono
-- [ ] DS-022 Botón con indicador de carga
-- [ ] DS-023 Botón de ancho completo
-- [ ] DS-024 Botón alto tipo mosaico responsive
-- [ ] DS-025 Botón cuadrado de acción
-- [ ] DS-026 Botón flotante (FAB)
-- [ ] DS-027 Botón dividido con menú
-- [ ] DS-028 Grupo de botones
-- [ ] DS-029 Botón copiar al portapapeles
-- [ ] DS-030 Botón descargar
-- [ ] DS-031 Botón volver / cancelar
-- [ ] DS-032 Botón confirmar con doble validación
-- [ ] DS-033 Botón de acción rápida
+
+- [D] DS-013 Botón principal
+- [D] DS-014 Botón secundario
+- [D] DS-015 Botón de contorno
+- [D] DS-016 Botón discreto (ghost)
+- [D] DS-017 Botón destructivo
+- [D] DS-018 Botón deshabilitado
+- [D] DS-019 Botón pequeño, mediano y grande
+- [P] DS-020 Botón con icono
+- [D] DS-021 Botón solo icono
+- [P] DS-022 Botón con indicador de carga
+- [P] DS-023 Botón de ancho completo
+- [P] DS-024 Botón alto tipo mosaico responsive
+- [P] DS-025 Botón cuadrado de acción
+- [P] DS-026 Botón flotante (FAB)
+- [P] DS-027 Botón dividido con menú
+- [P] DS-028 Grupo de botones
+- [P] DS-029 Botón copiar al portapapeles
+- [P] DS-030 Botón descargar
+- [P] DS-031 Botón volver / cancelar
+- [D] DS-032 Botón confirmar con doble validación
+- [P] DS-033 Botón de acción rápida
+
 03. Campos y formularios
 - [ ] DS-034 Campo de texto
 - [ ] DS-035 Campo de correo electrónico
@@ -76,6 +83,7 @@ Convenciones
 - [ ] DS-063 Formulario con guardado de borrador
 - [ ] DS-064 Formulario con campos condicionales
 - [ ] DS-065 Editor de texto enriquecido
+
 04. Navegación y estructura
 - [ ] DS-066 Header público
 - [ ] DS-067 Header autenticado
@@ -101,6 +109,7 @@ Convenciones
 - [ ] DS-087 Buscador global
 - [ ] DS-088 Selector de Workspace
 - [ ] DS-089 Selector de cuenta o perfil
+
 05. Tarjetas, contenedores y visualización
 - [ ] DS-090 Tarjeta básica
 - [ ] DS-091 Tarjeta clicable
@@ -131,6 +140,7 @@ Convenciones
 - [ ] DS-116 Carrusel
 - [ ] DS-117 Vista previa de documento
 - [ ] DS-118 Vista previa de QR
+
 06. Tablas y gestión de datos
 - [ ] DS-119 Tabla básica
 - [ ] DS-120 Tabla responsive
@@ -155,6 +165,7 @@ Convenciones
 - [ ] DS-139 Selector de columnas
 - [ ] DS-140 Contador de resultados
 - [ ] DS-141 Historial de cambios por registro
+
 07. Modales y flujos secundarios
 - [ ] DS-142 Modal informativo
 - [ ] DS-143 Modal de confirmación
@@ -175,6 +186,7 @@ Convenciones
 - [ ] DS-158 Asistente paso a paso (wizard)
 - [ ] DS-159 Indicador de pasos
 - [ ] DS-160 Confirmación de cambios sin guardar
+
 08. Mensajes, estados y feedback
 - [ ] DS-161 Toast de éxito
 - [ ] DS-162 Toast de error
@@ -199,6 +211,7 @@ Convenciones
 - [ ] DS-181 Confirmación de operación
 - [ ] DS-182 Indicador de cambios pendientes
 - [ ] DS-183 Indicador de sincronización
+
 09. Identidad, acceso y seguridad
 - [ ] DS-184 Formulario de login
 - [ ] DS-185 Formulario de registro
@@ -217,6 +230,7 @@ Convenciones
 - [ ] DS-198 Confirmación de acción sensible
 - [ ] DS-199 Vista de actividad de cuenta
 - [ ] DS-200 Panel de consentimiento y privacidad
+
 10. Aura, beneficiarios y tokens
 - [ ] DS-201 Tarjeta de Aura PERSONA
 - [ ] DS-202 Tarjeta de Aura PET
@@ -244,6 +258,7 @@ Convenciones
 - [ ] DS-224 Indicador de vencimiento
 - [ ] DS-225 Historial de escaneos
 - [ ] DS-226 Panel de visibilidad de datos
+
 11. Comercio, pagos y promociones
 - [ ] DS-227 Tarjeta de producto
 - [ ] DS-228 Catálogo de productos
@@ -266,6 +281,7 @@ Convenciones
 - [ ] DS-245 Tabla de precios
 - [ ] DS-246 Resumen de impuestos y totales
 - [ ] DS-247 Confirmación de compra
+
 12. Producción, inventario y despachos
 - [ ] DS-248 Tarjeta de orden de producción
 - [ ] DS-249 Tabla de lotes de fabricación
@@ -291,6 +307,7 @@ Convenciones
 - [ ] DS-269 Indicador de entrega
 - [ ] DS-270 Panel de seguimiento
 - [ ] DS-271 Gestión de devoluciones
+
 13. Soporte y comunicación
 - [ ] DS-272 Centro de ayuda
 - [ ] DS-273 Buscador de FAQ
@@ -315,6 +332,7 @@ Convenciones
 - [ ] DS-292 Centro de notificaciones
 - [ ] DS-293 Contador de mensajes sin leer
 - [ ] DS-294 Preferencias de notificación
+
 14. Administración, parámetros y auditoría
 - [ ] DS-295 Dashboard administrativo
 - [ ] DS-296 Tarjeta de KPI
@@ -341,6 +359,7 @@ Convenciones
 - [ ] DS-317 Registro de intentos fallidos
 - [ ] DS-318 Panel de configuración del sistema
 - [ ] DS-319 Indicador de cambios publicados
+
 15. Landing, marketing y contenido
 - [ ] DS-320 Hero principal
 - [ ] DS-321 Bloque de propuesta de valor
@@ -363,6 +382,7 @@ Convenciones
 - [ ] DS-338 Aviso de cookies
 - [ ] DS-339 Páginas legales
 - [ ] DS-340 Pantalla de bienvenida
+
 16. Archivos, multimedia y utilidades
 - [ ] DS-341 Subida de archivo
 - [ ] DS-342 Subida por arrastrar y soltar
@@ -386,6 +406,7 @@ Convenciones
 - [ ] DS-360 Indicador de conexión
 - [ ] DS-361 Atajos de teclado
 - [ ] DS-362 Buscador de comandos
+
 17. Accesibilidad y adaptación responsive
 - [ ] DS-363 Variantes móvil/tablet/escritorio
 - [ ] DS-364 Botones táctiles de tamaño adecuado
@@ -403,10 +424,10 @@ Convenciones
 - [ ] DS-376 Diseño para textos largos
 - [ ] DS-377 Áreas seguras en teléfonos
 - [ ] DS-378 Prevención de desbordamientos horizontales
+
 Registro de aprobaciones
 ID	Componente o patrón	Ruta de implementación	Fecha de aprobación	Observaciones
 —	Ninguno aprobado formalmente todavía	—	—	Los botones y el splash están implementados, pero falta validación formal del Design System.
-
 
 Criterios mínimos de aprobación
 1. Diseño coherente con la identidad visual de myAura.

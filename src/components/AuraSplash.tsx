@@ -1,12 +1,6 @@
 
 "use client";
 
-import { useState } from "react";
-
-type AuraSplashProps = {
-  mode: "simultaneous" | "sequential";
-};
-
 const corners = [
   "M 8 34 V 8 H 34",
   "M 66 8 H 92 V 34",
@@ -16,22 +10,19 @@ const corners = [
 
 const letters = ["m", "y", "A", "u", "r", "a"];
 
-export default function AuraSplash({ mode }: AuraSplashProps) {
-  const [replay, setReplay] = useState(0);
-
-  // Tiempos de la animación, en segundos
+export default function AuraSplash() {
+  // Tiempos originales de la animación
   const dotDuration = 0.9;
   const cornerStart = 1.0;
-  const cornerDuration = mode === "sequential" ? 0.55 : 1.2;
-  const cornerInterval = mode === "sequential" ? 0.55 : 0;
+  const cornerDuration = 0.55;
+  const cornerInterval = 0.55;
 
   const wordStart =
     cornerStart + cornerDuration + cornerInterval * 3 + 0.2;
 
   return (
-    <div className="flex flex-col items-center gap-5">
+    <div className="relative flex min-h-dvh w-full items-center justify-center bg-[#080B0D]">
       <div
-        key={replay}
         className="flex flex-col items-center"
         style={{ width: 220 }}
       >
@@ -47,7 +38,7 @@ export default function AuraSplash({ mode }: AuraSplashProps) {
             cx="50"
             cy="50"
             r="17"
-            fill="#006064"
+            fill="#00C2FF"
             className="aura-dot"
             style={{
               animationDuration: `${dotDuration}s`,
@@ -58,10 +49,10 @@ export default function AuraSplash({ mode }: AuraSplashProps) {
             <path
               key={index}
               d={path}
-              stroke="#080B0D"
+              stroke="#FFFFFF"
               strokeWidth="6"
-              strokeLinecap="butt"
-              strokeLinejoin="miter"
+              strokeLinecap="round"
+              strokeLinejoin="round"
               pathLength={1}
               className="aura-corner"
               style={{
@@ -87,7 +78,9 @@ export default function AuraSplash({ mode }: AuraSplashProps) {
               aria-hidden="true"
               className="aura-letter"
               style={{
-                animationDelay: `${wordStart + index * 0.15}s`,
+                animationDelay: `${
+                  wordStart + index * 0.15
+                }s`,
               }}
             >
               {letter}
@@ -95,13 +88,6 @@ export default function AuraSplash({ mode }: AuraSplashProps) {
           ))}
         </div>
       </div>
-
-      <button
-        onClick={() => setReplay((value) => value + 1)}
-        className="rounded-lg border border-zinc-300 px-5 py-2 text-sm text-zinc-700 hover:bg-zinc-100"
-      >
-        Repetir
-      </button>
 
       <style jsx>{`
         .aura-dot {
@@ -127,7 +113,7 @@ export default function AuraSplash({ mode }: AuraSplashProps) {
           font-weight: 700;
           line-height: 1.1;
           letter-spacing: -0.03em;
-          color: #080b0d;
+          color: #FFFFFF;
         }
 
         .aura-letter {
